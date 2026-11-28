@@ -3,6 +3,47 @@
   "channel": "mu-android",
   "releases": [
     {
+      "version": "1.0.64",
+      "date": "2026-11-28",
+      "title": "Release 1.0.64",
+      "entries": [
+        {
+          "category": "mapas",
+          "text": "Lorencia remasterizada: modelos, suelo con relieve y minimapa nuevos (los caminos y zonas seguras no cambian)."
+        },
+        {
+          "category": "graficos",
+          "text": "Graficos segun tu celular: el juego elige solo Bajo/Medio/Alto/Ultra y baja la carga si el telefono se calienta."
+        },
+        {
+          "category": "graficos",
+          "text": "Relieve del suelo en los mapas (calidad Alta y Ultra), niebla y agua mejoradas."
+        },
+        {
+          "category": "rendimiento",
+          "text": "Mas fluido mapa por mapa: Icarus, Aida, Tarkan, Arkania, Elbeland, Noria, Devias y peleas con mucha gente."
+        },
+        {
+          "category": "pase",
+          "text": "Pase de Batalla nuevo: temporadas, misiones por periodo, buzon de premios y codigo de 4 digitos para reclamar."
+        },
+        {
+          "category": "interfaz",
+          "text": "Interfaz nueva prendida por defecto; para volver a la clasica: Opciones > Juego > Volver a la interfaz clasica."
+        },
+        {
+          "category": "tienda",
+          "text": "X-Shop: Fenrir negro y Fenrir azul por Rex Coins. Skins nuevas de sets, armas y alas."
+        },
+        {
+          "category": "estabilidad",
+          "text": "Menos cierres y ventanas que dejaban al personaje sin moverse (duelo, cajas del servidor)."
+        }
+      ],
+      "download_bytes": 93774414,
+      "files_changed": 1943
+    },
+    {
       "version": "1.0.63",
       "date": "2026-11-21",
       "title": "Release 1.0.63",
