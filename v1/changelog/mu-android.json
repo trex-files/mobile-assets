@@ -3,6 +3,35 @@
   "channel": "mu-android",
   "releases": [
     {
+      "version": "1.0.67",
+      "date": "2026-11-29",
+      "title": "Release 1.0.67",
+      "entries": [
+        {
+          "category": "rendimiento",
+          "text": "El juego arranca mas liviano: sol, relieve del terreno y niebla detallada ya no se prenden solos."
+        },
+        {
+          "category": "rendimiento",
+          "text": "El mundo 3D queda en calidad maxima. Solo baja si activas Ultra performance."
+        },
+        {
+          "category": "interfaz",
+          "text": "Banco de joyas en el inventario, con scroll."
+        },
+        {
+          "category": "interfaz",
+          "text": "Modo ahorro en el HUD y flecha del minimapa estable."
+        },
+        {
+          "category": "interfaz",
+          "text": "La X-Shop muestra Rex Shop, Grand Shop y Adventure Shop."
+        }
+      ],
+      "download_bytes": 29242254,
+      "files_changed": 1
+    },
+    {
       "version": "1.0.66",
       "date": "2026-11-29",
       "title": "Release 1.0.66",
