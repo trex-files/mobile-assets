@@ -3,6 +3,27 @@
   "channel": "mu-android",
   "releases": [
     {
+      "version": "1.0.66",
+      "date": "2026-11-29",
+      "title": "Release 1.0.66",
+      "entries": [
+        {
+          "category": "interfaz",
+          "text": "Corregidos los iconos de habilidades en la rueda (hojas 0-based: ya no muestra iconos de otra clase)."
+        },
+        {
+          "category": "interfaz",
+          "text": "Corregidos los numeros de pociones que quedaban flotando al abrir o cerrar el inventario."
+        },
+        {
+          "category": "rendimiento",
+          "text": "Apertura mas fluida de inventario y menus nuevos sin tirones."
+        }
+      ],
+      "download_bytes": 29242411,
+      "files_changed": 1
+    },
+    {
       "version": "1.0.65",
       "date": "2026-11-29",
       "title": "Release 1.0.65",
