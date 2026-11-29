@@ -3,6 +3,23 @@
   "channel": "mu-android",
   "releases": [
     {
+      "version": "1.0.65",
+      "date": "2026-11-29",
+      "title": "Release 1.0.65",
+      "entries": [
+        {
+          "category": "interfaz",
+          "text": "Iconos de habilidades Master visibles en el Arbol Master y en la rueda de skills; las skills agregadas se sincronizan con el anillo de apuntado."
+        },
+        {
+          "category": "mapas",
+          "text": "Minimapa y mapa grande corregidos en Swamp of Calmness y en todos los mapas del servidor."
+        }
+      ],
+      "download_bytes": 29240421,
+      "files_changed": 1
+    },
+    {
       "version": "1.0.64",
       "date": "2026-11-28",
       "title": "Release 1.0.64",
