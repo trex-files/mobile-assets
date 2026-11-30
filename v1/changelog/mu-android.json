@@ -3,6 +3,23 @@
   "channel": "mu-android",
   "releases": [
     {
+      "version": "1.0.69",
+      "date": "2026-11-30",
+      "title": "Release 1.0.69",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "Arreglados el rumbo de la flecha en mapa grande y minimapa y el eje vertical del minimapa (arriba/abajo y diagonales coinciden con el movimiento real)."
+        },
+        {
+          "category": "correccion",
+          "text": "En Aida 1 (Osbourne / Piedras Refinadas) y maquinas de mezcla ya se puede agregar el siguiente item y combinar sin cerrar la ventana."
+        }
+      ],
+      "download_bytes": 28509195,
+      "files_changed": 1
+    },
+    {
       "version": "1.0.68",
       "date": "2026-11-30",
       "title": "Release 1.0.68",
