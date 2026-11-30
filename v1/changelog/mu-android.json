@@ -3,6 +3,35 @@
   "channel": "mu-android",
   "releases": [
     {
+      "version": "1.0.68",
+      "date": "2026-11-30",
+      "title": "Release 1.0.68",
+      "entries": [
+        {
+          "category": "rendimiento",
+          "text": "Interfaz nueva ~3x mas rapida al abrir y navegar (assets desempaquetados, diccionarios por idioma y carga diferida)."
+        },
+        {
+          "category": "interfaz",
+          "text": "Diseno minimalista mas limpio, 7 idiomas completos en vivo, quests sin texto corrupto y menu ampliado con Mas sistemas."
+        },
+        {
+          "category": "interfaz",
+          "text": "Nuevo boton Depositar todo en Banco de Joyas, editor de tamano/separacion de orbes y chat, y modal de Accesos rapidos corregido."
+        },
+        {
+          "category": "correccion",
+          "text": "Auditoria completa de comandos y protocolos: arreglado Tintado (colores, vista previa y protocolo real), comercio, ruleta, skins, eventos, quests, soporte y todos los paneles de la capa nueva."
+        },
+        {
+          "category": "correccion",
+          "text": "Arreglados Master Level al 100%, filtros de chat en vivo (Mercado), Play del MU Helper, Su Tienda, buffs en Loren Deep, asignacion masiva de stats, doble barra de Target, contador de Blood Castle y temblor en tienda."
+        }
+      ],
+      "download_bytes": 28509198,
+      "files_changed": 1
+    },
+    {
       "version": "1.0.67",
       "date": "2026-11-29",
       "title": "Release 1.0.67",
