@@ -3,6 +3,19 @@
   "channel": "mu-android",
   "releases": [
     {
+      "version": "1.0.71",
+      "date": "2026-12-01",
+      "title": "Release 1.0.71",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "Adventure Coins, Grand Coins y Zen muestran su emblema (azul, dorado y verde). Ya no salen como la moneda de Zen recolorida."
+        }
+      ],
+      "download_bytes": 28511451,
+      "files_changed": 1
+    },
+    {
       "version": "1.0.70",
       "date": "2026-12-01",
       "title": "Release 1.0.70",
