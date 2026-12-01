@@ -3,6 +3,35 @@
   "channel": "mu-android",
   "releases": [
     {
+      "version": "1.0.70",
+      "date": "2026-12-01",
+      "title": "Release 1.0.70",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "En la X-Shop, Grand Coins y Adventure Coins muestran su propio catalogo y su moneda."
+        },
+        {
+          "category": "correccion",
+          "text": "El boton Listo del editor de orbes queda a la vista. Un toque en el minimapa ya no lo esconde."
+        },
+        {
+          "category": "correccion",
+          "text": "Los avisos de quien mata a quien ya no quedan debajo del minimapa. Los mensajes de sistema salen al costado, fuera del chat chico."
+        },
+        {
+          "category": "novedad",
+          "text": "El inventario muestra Zen, Rex, Grand y Adventure. Los excelentes brillan y las cajas de Kundun ya no salen como la cajita de zen."
+        },
+        {
+          "category": "correccion",
+          "text": "El pase de batalla pide el codigo de 4 digitos en el panel y reclama el premio ahi."
+        }
+      ],
+      "download_bytes": 28511597,
+      "files_changed": 1
+    },
+    {
       "version": "1.0.69",
       "date": "2026-11-30",
       "title": "Release 1.0.69",
