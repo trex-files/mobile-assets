@@ -3,6 +3,47 @@
   "channel": "mu-android",
   "releases": [
     {
+      "version": "1.0.72",
+      "date": "2026-12-03",
+      "title": "Release 1.0.72",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "Guild: las pestañas Guild, Alianza y Hostilidad vuelven a cambiar de sección."
+        },
+        {
+          "category": "correccion",
+          "text": "Las cajas de Kundun se ven como Kundun también en el baúl, las tiendas y el intercambio."
+        },
+        {
+          "category": "mejora",
+          "text": "Los carteles de las tiendas personales son translúcidos: ya no tapan a los personajes."
+        },
+        {
+          "category": "correccion",
+          "text": "Inventario: las joyas se usan soltándolas sobre el ítem y las pilas se juntan igual."
+        },
+        {
+          "category": "mejora",
+          "text": "Mover ítems en el inventario y el baúl responde al instante."
+        },
+        {
+          "category": "correccion",
+          "text": "Susurrar a un amigo, a alguien del guild o a un jugador abre el chat en Privados con su nombre."
+        },
+        {
+          "category": "correccion",
+          "text": "Avisos de muertes: también se muestran los que el servidor manda con el aviso clásico."
+        },
+        {
+          "category": "correccion",
+          "text": "Pase de batalla: el código también se puede escribir en el chat (/bpc 1234)."
+        }
+      ],
+      "download_bytes": 28511199,
+      "files_changed": 1
+    },
+    {
       "version": "1.0.71",
       "date": "2026-12-01",
       "title": "Release 1.0.71",
