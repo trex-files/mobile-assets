@@ -3,6 +3,19 @@
   "channel": "mu-android",
   "releases": [
     {
+      "version": "1.0.73",
+      "date": "2026-12-05",
+      "title": "Release 1.0.73",
+      "entries": [
+        {
+          "category": "mejora",
+          "text": "Navidad: se agregan los modelos del Fenrir Navidad y del Pet Navidad."
+        }
+      ],
+      "download_bytes": 1146316,
+      "files_changed": 13
+    },
+    {
       "version": "1.0.72",
       "date": "2026-12-03",
       "title": "Release 1.0.72",
