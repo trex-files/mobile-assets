@@ -2,7 +2,7 @@
   "product": "mu",
   "channel": "mu-android",
   "platform": "android-arm64",
-  "latest": "1.0.74",
+  "latest": "1.0.75",
   "min_supported": "",
-  "updated_at": "2026-12-08T18:02:32Z"
+  "updated_at": "2026-12-08T18:05:44Z"
 }

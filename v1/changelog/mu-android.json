@@ -3,6 +3,39 @@
   "channel": "mu-android",
   "releases": [
     {
+      "version": "1.0.75",
+      "date": "2026-12-08",
+      "title": "Release 1.0.75",
+      "entries": [
+        {
+          "category": "correccion",
+          "text": "Mapa grande: los spots, portales y NPC se ven en todos los mapas (Swamp, Aida, Kanturu, Karutan y el resto)."
+        },
+        {
+          "category": "correccion",
+          "text": "Banco de joyas: las cinco columnas se ven enteras y se quitó el mosaico «Depositar todas» (queda el botón de arriba)."
+        },
+        {
+          "category": "correccion",
+          "text": "Las ventanas grandes ya no se salen de la pantalla con la interfaz agrandada."
+        },
+        {
+          "category": "correccion",
+          "text": "Grupo: se ven y se deslizan los 10 miembros; con la interfaz nueva ya no aparece la lista vieja encima."
+        },
+        {
+          "category": "mejora",
+          "text": "El marco «Jugadores» muestra a todo el grupo con su barra de vida; tocá un nombre para elegirlo de objetivo."
+        },
+        {
+          "category": "mejora",
+          "text": "Flecha del minimapa más grande."
+        }
+      ],
+      "download_bytes": 28528113,
+      "files_changed": 1
+    },
+    {
       "version": "1.0.74",
       "date": "2026-12-08",
       "title": "Release 1.0.74",
